@@ -1,0 +1,2 @@
+gname,seed,code,n,k,d,dx,dz,wx,wz,A,B,filename
+C5 x S3,3,"[[540,4,15]]",540,4,15,15,15,9,9,f1*f2*f3^2;f1*f2^4*f3^2;f3;f3^2;f1*f2;f1*f2^4,f1*f2^3;f1*f2^2;f2^3*f3^2;f2^2*f3;f1*f2^2*f3;f1*f2^3*f3,C5xS3_n540_k4_d15_dx15_dz15_633x633

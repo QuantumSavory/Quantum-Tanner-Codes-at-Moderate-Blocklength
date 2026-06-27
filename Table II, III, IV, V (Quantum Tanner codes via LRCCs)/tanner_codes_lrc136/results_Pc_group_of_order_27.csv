@@ -1,0 +1,2 @@
+gname,seed,code,n,k,d,dx,dz,wx,wz,A,B,filename
+C9 x C3,4,"[[648,4,96]]",648,4,96,96,96,12,12,f2^2*f3;f2*f3^2;f1*f2^2*f3;f1^2*f2*f3;f1*f2^2;f1^2*f2*f3^2,f1^2*f2;f1*f2^2*f3^2;f3;f3^2;f1*f3^2;f1^2;f1^2*f3;f1*f3,C9xC3_n648_k4_d96_dx96_dz96_633x844

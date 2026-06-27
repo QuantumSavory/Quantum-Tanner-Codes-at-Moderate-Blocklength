@@ -1,0 +1,6 @@
+gname,seed,code,n,k,d,dx,dz,wx,wz,A,B,filename
+(C2 x C2 x C2 x C2) : C2,1,"[[784,46,6]]",784,46,6,12,6,16,16,f3*f4*f5;f5;f4*f5;f1*f2*f3;f1*f2*f3*f4*f5;f2*f3*f4*f5;f2*f3*f4,f1*f3*f5;f1*f3;f1*f5;f2*f5;f1*f2*f4*f5;f1*f2*f5;f4,C2xC2xC2xC2:C2_n784_k46_d6_dx12_dz6_743x734
+(C2 x C2 x C2 x C2) : C2,2,"[[784,52,12]]",784,52,12,16,12,16,16,f2*f5;f1*f2*f5;f1*f2*f4*f5;f1*f4;f1*f3;f1*f3*f5;f1,f2*f3*f4*f5;f3*f4;f1*f2*f3*f4;f1*f2*f3*f5;f3*f4*f5;f1*f2*f3;f1*f2*f3*f4*f5,C2xC2xC2xC2:C2_n784_k52_d12_dx16_dz12_743x734
+(C2 x C2 x C2 x C2) : C2,3,"[[784,46,6]]",784,46,6,12,6,16,16,f3*f4;f3*f4*f5;f3;f1*f2*f4*f5;f1*f2*f5;f3*f5;f1*f4,f4;f1*f3*f5;f1*f3;f2*f3;f4*f5;f1*f3*f4*f5;f1*f3*f4,C2xC2xC2xC2:C2_n784_k46_d6_dx12_dz6_743x734
+(C2 x C2 x C2 x C2) : C2,4,"[[784,30,10]]",784,30,10,10,16,16,16,f2*f3;f1*f2*f4*f5;f1*f2*f5;f2*f5;f1;f1*f2*f3*f4*f5;f1*f2*f3,f1*f3*f4*f5;f1*f3*f4;f3;f4*f5;f1*f3*f5;f1*f3;f4,C2xC2xC2xC2:C2_n784_k30_d10_dx10_dz16_743x734
+(C2 x C2 x C2 x C2) : C2,5,"[[784,29,12]]",784,29,12,12,13,16,16,f1*f2*f3*f5;f1*f2*f3*f4;f3*f4;f2*f4;f1*f2*f3*f4*f5;f1*f2*f3;f2*f3,f1*f3*f4;f1*f3*f4*f5;f1*f4;f4*f5;f2*f3*f5;f1*f3*f5;f1*f3,C2xC2xC2xC2:C2_n784_k29_d12_dx12_dz13_743x734
